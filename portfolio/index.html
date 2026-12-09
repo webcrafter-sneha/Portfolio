@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sneha — Aspiring Web Developer</title>
+  <meta name="description" content="Portfolio of Sneha, BCA student and aspiring web developer." />
+  <!-- Google Fonts (falls back to system fonts if offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  
+</head>
+<body>
+
+  <!-- ========== NAVIGATION ========== -->
+  <header class="navbar" id="navbar">
+    <nav class="container nav-inner">
+      <a href="#home" class="logo">Sneha<span>.</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li class="mobile-only"><a href="#contact" class="btn btn-accent">Let's Talk</a></li>
+      </ul>
+      <a href="#contact" class="btn btn-accent desktop-only">Let's Talk</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ========== HERO ========== -->
+    <section class="hero" id="home">
+      <div class="hero-dots"><span></span><span></span><span></span><span></span><span></span></div>
+      <div class="container hero-grid">
+        <div class="hero-text reveal">
+          <span class="status"><i></i> OPEN TO LEARNING &amp; OPPORTUNITIES</span>
+          <h1>Hi, I'm Sneha.<br /><span class="text-accent">An Aspiring</span> Web Developer</h1>
+          <p>I build responsive websites and interactive digital experiences using modern web technologies. I'm passionate about learning, creating useful projects, and growing as a developer.</p>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-accent">Explore My Work</a>
+            <a href="#contact" class="btn btn-ghost">Get In Touch</a>
+          </div>
+          <div class="socials">
+            <a href="#" class="social js-github" target="_blank" rel="noreferrer" aria-label="GitHub">GH</a>
+            <a href="#" class="social js-linkedin" target="_blank" rel="noreferrer" aria-label="LinkedIn">in</a>
+          </div>
+        </div>
+
+        <!-- CSS-only developer visual -->
+        <div class="hero-visual reveal" aria-hidden="true">
+          <div class="blob blob-1"></div>
+          <div class="blob blob-2"></div>
+          <div class="editor">
+            <div class="editor-bar"><i class="red"></i><i class="yellow"></i><i class="green"></i><span>sneha.js</span></div>
+<pre class="editor-code"><span class="kw">const</span> developer = {
+  name: <span class="str">"Sneha"</span>,
+  role: <span class="str">"Web Developer"</span>,
+  stack: [<span class="arr">"HTML"</span>, <span class="arr">"CSS"</span>, <span class="arr">"JS"</span>],
+  learning: <span class="str">"React.js"</span>,
+};
+
+<span class="kw">build</span>(developer)<span id="typed"></span><span class="cursor"></span></pre>
+          </div>
+          <div class="badge float b1">HTML5 <span class="text-accent">●</span></div>
+          <div class="badge float b2"><strong>BCA</strong><small>Class of 2027</small></div>
+          <div class="badge float b3">PHP · MySQL</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section class="section about contours" id="about">
+      <div class="container two-col">
+        <div class="about-visual reveal" aria-hidden="true">
+          <div class="ring"></div><div class="about-visual reveal"><img src="imageofme.jpeg" alt="" class="profile-photo">
+</div></span>
+        </div>
+        <div class="reveal">
+          <p class="eyebrow">About Me</p>
+          <h2>A Little About Me</h2>
+          <p class="muted">I'm Sneha, a BCA student graduating in 2027 with an interest in web development and creating user-friendly digital experiences. I enjoy working with HTML, CSS, JavaScript, PHP, and MySQL, and I'm exploring React to build interactive interfaces. Through my college projects and learning experiences, I'm developing my problem-solving skills and building a strong foundation for my career in technology.</p>
+          <div class="info-cards">
+            <div class="info-card"><h3>Education</h3><p>BCA, VNSGU College</p></div>
+            <div class="info-card alt"><h3>Current Focus</h3><p>Web Development</p></div>
+            <div class="info-card"><h3>Learning Mindset</h3><p>Exploring technologies through practical projects</p></div>
+          </div>
+          <div class="learning"><strong>Currently learning:</strong><span class="pill">React.js</span><span class="pill">Frontend Development</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SKILLS ========== -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head reveal"><p class="eyebrow">Skills</p><h2>My Technical Toolkit</h2></div>
+        <div class="skills-grid">
+          <div class="skill-card reveal">
+            <div class="skill-icon">&lt;/&gt;</div><h3>Frontend Development</h3>
+            <div class="tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>React.js</span><span>Bootstrap</span><span>Responsive Web Design</span></div>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-icon">{ }</div><h3>Backend &amp; Database</h3>
+            <div class="tags"><span>PHP</span><span>MySQL</span></div>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-icon">Py</div><h3>Programming</h3>
+            <div class="tags"><span>Python</span></div>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-icon">⎇</div><h3>Development Tools</h3>
+            <div class="tags"><span>Git</span><span>GitHub</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PROJECTS ========== -->
+    <section class="section surface" id="projects">
+      <div class="container">
+        <div class="section-head reveal"><p class="eyebrow">Portfolio</p><h2>Projects I've Built</h2></div>
+
+        <!-- PROJECT CARD: copy this whole <article> to add a new project -->
+        <article class="project-card reveal">
+          <div class="dashboard" aria-hidden="true">
+            <div class="dash-side"><i class="w"></i><i class="on"></i><i></i><i></i><i></i></div>
+            <div class="dash-main">
+              <div class="dash-stats">
+                <div><small>Medicines</small><b>248</b></div>
+                <div><small>In stock</small><b>212</b></div>
+                <div><small>Low</small><b class="text-accent">9</b></div>
+              </div>
+              <div class="dash-table">
+                <p><span>Paracetamol</span><span>120 units</span></p>
+                <p><span>Amoxicillin</span><span>64 units</span></p>
+                <p><span>Cetirizine</span><span class="text-accent">8 units</span></p>
+                <p><span>Ibuprofen</span><span>45 units</span></p>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <p class="eyebrow">Project · PHP &amp; MySQL</p>
+            <h3>Pharmacy Management System</h3>
+            <p class="muted">A project developed to practice building a database-driven pharmacy management application. The project uses PHP for server-side functionality and MySQL for storing and managing application data.</p>
+            <div class="tech-tags"><span>PHP</span><span>MySQL</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Bootstrap</span></div>
+            <p class="status-line"><i></i> Completed locally · Academic project</p>
+            <button class="btn btn-primary details-toggle" aria-expanded="false">Project Details</button>
+            <dl class="details" hidden>
+              <div><dt>Overview</dt><dd>A practical application for managing medicine records and inventory, built as part of my BCA coursework.</dd></div>
+              <div><dt>Technologies</dt><dd>PHP, MySQL, HTML, CSS, JavaScript and Bootstrap.</dd></div>
+              <div><dt>What I learned</dt><dd>How to connect PHP with a MySQL database, run queries, and display stored data on web pages.</dd></div>
+              <div><dt>Experience</dt><dd>Building a complete college application from planning to a working local version.</dd></div>
+            </dl>
+          </div>
+        </article>
+        <p class="center muted small">More projects coming soon.</p>
+      </div>
+    </section>
+
+    <!-- ========== EDUCATION ========== -->
+    <section class="section" id="education">
+      <div class="container narrow">
+        <div class="section-head reveal"><p class="eyebrow">Journey</p><h2>My Learning Journey</h2></div>
+        <ol class="timeline">
+          <li class="reveal">
+            <div class="t-card">
+              <span class="t-tag">Expected 2027</span>
+              <h3>Bachelor of Computer Applications (BCA)</h3>
+              <p class="t-org">VNSGU College</p>
+              <p class="muted">Building a foundation in programming, databases, and software development.</p>
+            </div>
+          </li>
+          <li class="reveal">
+            <div class="t-card">
+              <span class="t-tag">Internship</span>
+              <h3>Data Analytics Internship</h3>
+              <!-- EDIT: add organization, dates, tools and responsibilities -->
+              <p class="t-org">Organization name — to be added</p>
+              <p class="muted">Gained internship exposure to data analytics.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section class="section contact" id="contact">
+      <div class="container two-col">
+        <div class="reveal">
+          <p class="eyebrow light">Contact</p>
+          <h2>Let's Connect</h2>
+          <p class="contact-text">I'm always interested in learning, collaborating on projects, and exploring opportunities to grow as a developer. Feel free to get in touch.</p>
+          <ul class="contact-links">
+            <li><a href="#" class="js-email">✉ <span class="js-email-text"></span></a></li>
+            <li><a href="#" class="js-github" target="_blank" rel="noreferrer">GitHub</a></li>
+            <li><a href="#" class="js-linkedin" target="_blank" rel="noreferrer">LinkedIn</a></li>
+          </ul>
+        </div>
+
+        <!-- Backend-ready: set action/method later to connect a real service -->
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <div class="form-success" id="formSuccess" role="status" hidden>
+            Thanks! Your details look good. This form is a frontend demo, so no message was actually sent yet.
+          </div>
+          <div class="field"><label for="name">Full Name</label><input id="name" name="name" type="text" /><small class="error"></small></div>
+          <div class="field"><label for="email">Email Address</label><input id="email" name="email" type="email" /><small class="error"></small></div>
+          <div class="field"><label for="subject">Subject</label><input id="subject" name="subject" type="text" /><small class="error"></small></div>
+          <div class="field"><label for="message">Message</label><textarea id="message" name="message" rows="4"></textarea><small class="error"></small></div>
+          <button type="submit" class="btn btn-accent full">Send Message</button>
+       
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#home" class="logo">Sneha<span>.</span></a>
+      <ul class="footer-links">
+        <li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li><li><a href="#education">Education</a></li><li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="footer-social">
+        <a href="#" class="js-github" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="#" class="js-linkedin" target="_blank" rel="noreferrer">LinkedIn</a>
+      </div>
+      <p class="copy">© <span id="year"></span> · Designed &amp; Built by Sneha</p>
+    </div>
+  </footer>
+
+  <a href="#home" class="back-to-top" id="backToTop" aria-label="Back to top">↑</a>
+
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
